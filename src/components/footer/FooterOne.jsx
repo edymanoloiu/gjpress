@@ -54,6 +54,9 @@ const FooterOne = () => {
 					{/* End of .footer-bottom-links */}
 					<ul id="menu-footer-bottom-menu" className="footer-bottom-links">
 						<li>
+							<a href={"https://advertoriale247.ro/advertoriale?site=gjpress.ro&utm_source=gjpress.ro&utm_medium=owned_footer&utm_campaign=local_publication"} rel="sponsored">Publicitate pe gjpress.ro prin Advertoriale247</a>
+						</li>
+						<li>
 							<Link href="/reteaua-weboratory">Rețeaua Weboratory</Link>
 						</li>
 						<li>
