@@ -1,3 +1,5 @@
+import RelatedPosts from '../../components/post/RelatedPosts';
+import { getRelatedPosts } from '../../../lib/relatedPosts';
 import { getAllPosts } from "../../../lib/postsList.js";
 import { getPostBySlug } from "../../../lib/postBody.js";
 import markdownToHtml from "../../../lib/markdownToHtml";
@@ -12,7 +14,7 @@ import PostFormatText from "../../components/post/post-format/PostFormatText";
 import PostSectionSix from "../../components/post/PostSectionSix";
 import { isRecomandarePost } from "../../../lib/recomandarePosts";
 
-const PostDetails = ({ postContent, allPosts }) => {
+const PostDetails = ({ postContent, allPosts, relatedPosts }) => {
 	const siteUrl = 'https://gjpress.ro';
 	const toAbsoluteUrl = (value) => {
 		if (!value) return `${siteUrl}/images/logo.png`;
@@ -88,6 +90,7 @@ const PostFormatHandler = () => {
 			<HeaderOne />
 			<Breadcrumb bCat={postContent.cate} aPage={postContent.title} />
 			<PostFormatHandler />
+			<RelatedPosts posts={relatedPosts} />
 			<PostSectionSix postData={allPosts.sort((a, b) => new Date(b.date) - new Date(a.date))} all={true} />
 			<FooterOne />
 		</>
@@ -169,13 +172,16 @@ export async function getStaticProps({ params }) {
 		.sort((a, b) => new Date(b.date) - new Date(a.date))
 		.slice(0, 100);
 
+	const relatedPosts = getRelatedPosts(post, await getAllPosts(['title', 'slug', 'date', 'cate', 'tags', 'isPromo']));
+
 	return {
 		props: {
 			postContent: {
 				...post,
 				content
 			},
-			allPosts
+			allPosts,
+			relatedPosts
 		}
 	}
 }
