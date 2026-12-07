@@ -6,7 +6,7 @@
   "scripts": {
     "generate:rss": "node scripts/generate-rss.js",
     "generate:posts": "node scripts/generate-posts-json.js",
-    "prebuild": "npm run generate:posts && npm run generate:search && npm run generate:homepage-posts && npm run generate:partner-sitemaps",
+    "prebuild": "npm run generate:posts && npm run generate:homepage-posts && npm run generate:partner-sitemaps",
     "dev": "next dev --turbopack",
     "build": "NODE_ENV=production next build --webpack && next-sitemap && node scripts/postbuild.cjs",
     "start": "next start",
@@ -18,7 +18,6 @@
     "deploy": "npm run pages:build && wrangler pages deploy",
     "open-next:build": "open-next build --webpack",
     "cf:build": "opennextjs-cloudflare build",
-    "generate:search": "node scripts/generate-search-index.js",
     "cf:deploy": "opennextjs-cloudflare deploy",
     "cf:upload": "opennextjs-cloudflare upload",
     "generate:homepage-posts": "node scripts/generate-homepage-posts.js",
