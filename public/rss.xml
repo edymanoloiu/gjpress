@@ -9,9 +9,19 @@
             <link>https://gjpress.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 13:50:54 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 21:11:30 GMT</lastBuildDate>
         <atom:link href="https://gjpress.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Ce acte cer primăriei șoferii din Târgu Jiu pentru reînnoirea parcărilor de reședință]]></title>
+            <description><![CDATA[Contractele semnate în 2022 expiră la finalul lui 2026. Solicitarea de reînnoire poate fi depusă până la 30 iunie 2027.]]></description>
+            <link>https://gjpress.ro/post/acte-reinnoire-parcare-resedinta-targu-jiu-2027</link>
+            <guid isPermaLink="true">https://gjpress.ro/post/acte-reinnoire-parcare-resedinta-targu-jiu-2027</guid>
+            <category><![CDATA[Târgu Jiu]]></category>
+            <category><![CDATA[Servicii publice]]></category>
+            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/targu-jiu-parcari-reinnoire-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Activități culturale relevante în Târgu Jiu - 17 decembrie 2026]]></title>
             <description><![CDATA[Pe 17 decembrie 2026, Târgu Jiu se umple de evenimente culturale dedicate sărbătorilor de iarnă, de la colinde la expoziții și târguri. Iată ce nu trebuie ratat.]]></description>
@@ -188,16 +198,6 @@
             <category><![CDATA[Azi in Targu Jiu]]></category>
             <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://cdn.britannica.com/52/151252-050-78F72877/Gate-of-the-Kiss-Constantin-Brancusi-World.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop azi pentru zodia ta – previziuni actualizate zilnic – 09 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 09 decembrie 2026 Berbec General: Din perspectivă astrologică, ziua favorizează inițiative clare și reducerea ambiguității. Evită deciziile impulsive: câteva minute de reflecție te pot scuti de corecții ulterioare. Fapt: responsabilitățile curente necesită atenție; estimare: dacă prioritizezi, poți obține progrese vizibile. În investigare rămâne impactul unor propuneri pe termen lung, evaluat mai bine]]></description>
-            <link>https://gjpress.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-09-decembrie-2026</link>
-            <guid isPermaLink="true">https://gjpress.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-09-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targu Jiu]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
