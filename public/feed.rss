@@ -9,7 +9,7 @@
             <link>https://gjpress.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 10:49:39 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 12:12:44 GMT</lastBuildDate>
         <atom:link href="https://gjpress.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -22,6 +22,15 @@
             <category><![CDATA[ghiduri auto]]></category>
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
             <enclosure url="/images/posts/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Concert de colinde programat la Sala Sporturilor din Târgu Jiu pe 20 decembrie]]></title>
+            <description><![CDATA[Agenda culturală a Consiliului Județean Gorj include spectacolul „La Nașterea Domnului” duminică, 20 decembrie 2026, la Sala Sporturilor din Târgu Jiu.]]></description>
+            <link>https://gjpress.ro/post/concert-colinde-nasterea-domnului-sala-sporturilor-targu-jiu-20-decembrie</link>
+            <guid isPermaLink="true">https://gjpress.ro/post/concert-colinde-nasterea-domnului-sala-sporturilor-targu-jiu-20-decembrie</guid>
+            <category><![CDATA[Actualitate]]></category>
+            <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/concert-colinde-nasterea-domnului-sala-sporturilor-targu-jiu-20-decembrie.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Evenimente culturale de marcă în Târgu Jiu - 18 decembrie 2026]]></title>
@@ -190,15 +199,6 @@
             <category><![CDATA[Evenimente si cultura]]></category>
             <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele de 9 decembrie 2026 în județul Gorj: Accidente, schimbări administrative și culturale]]></title>
-            <description><![CDATA[Pe 9 decembrie 2026, județul Gorj a fost scena unor evenimente importante, incluzând accidente grave, modificări în conducerea instituțiilor și transformări culturale. Aici sunt detalii esențiale despre fiecare sector implicat.]]></description>
-            <link>https://gjpress.ro/post/evenimentele-de-9-decembrie-2026-in-judetul-gorj-accidente-schimbari-administrative-si-culturale</link>
-            <guid isPermaLink="true">https://gjpress.ro/post/evenimentele-de-9-decembrie-2026-in-judetul-gorj-accidente-schimbari-administrative-si-culturale</guid>
-            <category><![CDATA[Azi in Targu Jiu]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.britannica.com/52/151252-050-78F72877/Gate-of-the-Kiss-Constantin-Brancusi-World.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
