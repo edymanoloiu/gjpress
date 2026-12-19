@@ -9,9 +9,29 @@
             <link>https://gjpress.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 21:11:30 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 10:49:39 GMT</lastBuildDate>
         <atom:link href="https://gjpress.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[CautiMasina.ro separă publicația auto de aplicația de căutare]]></title>
+            <description><![CDATA[Știrile, testele și ghidurile rămân pe CautiMasina.ro. Cercetarea personalizată a ofertelor auto este disponibilă în aplicația separată.]]></description>
+            <link>https://gjpress.ro/post/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026</link>
+            <guid isPermaLink="true">https://gjpress.ro/post/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026</guid>
+            <category><![CDATA[CautiMasina]]></category>
+            <category><![CDATA[știri auto]]></category>
+            <category><![CDATA[ghiduri auto]]></category>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimente culturale de marcă în Târgu Jiu - 18 decembrie 2026]]></title>
+            <description><![CDATA[Pe 18 decembrie 2026, Târgu Jiu devine gazda unor evenimente culturale semnificative, care subliniază tradițiile locale și creativitatea artistică. Iată ce nu trebuie ratat.]]></description>
+            <link>https://gjpress.ro/post/evenimente-culturale-de-marca-in-targu-jiu-18-decembrie-2026</link>
+            <guid isPermaLink="true">https://gjpress.ro/post/evenimente-culturale-de-marca-in-targu-jiu-18-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://images.pexels.com/photos/33129/popcorn-movie-party-entertainment.jpg" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Ce acte cer primăriei șoferii din Târgu Jiu pentru reînnoirea parcărilor de reședință]]></title>
             <description><![CDATA[Contractele semnate în 2022 expiră la finalul lui 2026. Solicitarea de reînnoire poate fi depusă până la 30 iunie 2027.]]></description>
@@ -178,25 +198,6 @@
             <guid isPermaLink="true">https://gjpress.ro/post/evenimentele-de-9-decembrie-2026-in-judetul-gorj-accidente-schimbari-administrative-si-culturale</guid>
             <category><![CDATA[Azi in Targu Jiu]]></category>
             <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.britannica.com/52/151252-050-78F72877/Gate-of-the-Kiss-Constantin-Brancusi-World.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Horoscop azi pentru zodia ta – previziuni actualizate zilnic – 10 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 10 decembrie 2026 Berbec General: Azi e utilă prudența în decizii care cer energie și inițiativă. Contextul favorizează clarificarea priorităților, dar există riscul de a porni proiecte fără plan concret. Observațiile astrale sugerează să verificați informațiile înainte de a le folosi în luarea deciziilor. Păstrați comunicarea deschisă cu partenerii de lucru și]]></description>
-            <link>https://gjpress.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-10-decembrie-2026</link>
-            <guid isPermaLink="true">https://gjpress.ro/post/horoscop-azi-pentru-zodia-ta-previziuni-actualizate-zilnic-10-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targu Jiu]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimente relevante din județul Gorj pe 8 decembrie 2026]]></title>
-            <description><![CDATA[Pe 8 decembrie 2026, județul Gorj a fost scena unor evenimente importante, inclusiv accidente rutiere, știri din economia locală și realizări în educație, toate aceste aspecte fiind esențiale pentru comunitate.]]></description>
-            <link>https://gjpress.ro/post/evenimente-relevante-din-judetul-gorj-pe-8-decembrie-2026</link>
-            <guid isPermaLink="true">https://gjpress.ro/post/evenimente-relevante-din-judetul-gorj-pe-8-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targu Jiu]]></category>
-            <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://cdn.britannica.com/52/151252-050-78F72877/Gate-of-the-Kiss-Constantin-Brancusi-World.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
