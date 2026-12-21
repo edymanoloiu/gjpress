@@ -9,7 +9,7 @@
             <link>https://gjpress.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 11:49:33 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 12:33:15 GMT</lastBuildDate>
         <atom:link href="https://gjpress.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -31,6 +31,16 @@
             <category><![CDATA[decembrie 2026]]></category>
             <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/lps-targu-jiu-css-ramnicu-valcea-handbal-31-33.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Polovragi anunță finalizarea extinderii rețelei electrice pe Calea Tudor Vladimirescu]]></title>
+            <description><![CDATA[Lucrarea privește rețeaua de joasă tensiune din satul Polovragi, lângă DN 67. Primăria nu a publicat încă detalii despre cost și beneficiari.]]></description>
+            <link>https://gjpress.ro/post/polovragi-extindere-retea-electrica-joasa-tensiune-dn67</link>
+            <guid isPermaLink="true">https://gjpress.ro/post/polovragi-extindere-retea-electrica-joasa-tensiune-dn67</guid>
+            <category><![CDATA[știri locale]]></category>
+            <category><![CDATA[decembrie 2026]]></category>
+            <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/polovragi-extindere-retea-electrica-joasa-tensiune-dn67.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[CautiMasina.ro separă publicația auto de aplicația de căutare]]></title>
@@ -189,17 +199,6 @@
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Accident mortal pe DJ 673, lângă Borăscu: bărbatul care a sunat la 112 a fost reținut]]></title>
-            <description><![CDATA[IPJ Gorj spune că șoferul implicat în accidentul mortal din 5 decembrie, de lângă Borăscu, ar fi fost chiar apelantul la 112. Bărbatul a fost reținut pentru ucidere din culpă și părăsirea locului accidentului.]]></description>
-            <link>https://gjpress.ro/post/accident-mortal-dj-673-borascu-apel-112-retinut</link>
-            <guid isPermaLink="true">https://gjpress.ro/post/accident-mortal-dj-673-borascu-apel-112-retinut</guid>
-            <category><![CDATA[Gorj]]></category>
-            <category><![CDATA[Borăscu]]></category>
-            <category><![CDATA[accidente rutiere]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/accident-mortal-dj-673-borascu-apel-112-retinut.webp" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
