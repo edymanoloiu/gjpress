@@ -9,9 +9,19 @@
             <link>https://gjpress.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 21 Dec 2026 10:38:39 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 21 Dec 2026 11:49:33 GMT</lastBuildDate>
         <atom:link href="https://gjpress.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[13.000 de lei reclamați dispăruți dintr-o mașină parcată în Bengești-Ciocadia]]></title>
+            <description><![CDATA[IPJ Gorj cercetează un posibil furt calificat. Banii și persoana implicată nu fuseseră identificate în comunicatul inițial.]]></description>
+            <link>https://gjpress.ro/post/bengesti-ciocadia-13000-lei-disparuti-masina-garaj</link>
+            <guid isPermaLink="true">https://gjpress.ro/post/bengesti-ciocadia-13000-lei-disparuti-masina-garaj</guid>
+            <category><![CDATA[știri locale]]></category>
+            <category><![CDATA[decembrie 2026]]></category>
+            <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/bengesti-ciocadia-13000-lei-disparuti-masina-garaj.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Handbal juvenil la Târgu Jiu: LPS, învinsă la două goluri de CSS Râmnicu Vâlcea]]></title>
             <description><![CDATA[FRH a înregistrat scorul de 31–33 pentru partida din 19 decembrie, desfășurată în Sala Litovoi.]]></description>
@@ -190,16 +200,6 @@
             <category><![CDATA[accidente rutiere]]></category>
             <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/accident-mortal-dj-673-borascu-apel-112-retinut.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astrele azi: horoscop zilnic complet pentru toate zodiile – 10 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 10 decembrie 2026 Subiectul zilei: textul de mai jos oferă observații generale și estimări pentru fiecare zodie; nu reprezintă sfaturi profesionale personalizate, ci recomandări generale bazate pe tendințe comportamentale observate. Berbec General: Astăzi concentrarea se poate diminua după-amiaza; planificați întâlnirile importante dimineața când răspunsurile vin mai prompt. Observație: aceasta este o estimare]]></description>
-            <link>https://gjpress.ro/post/astrele-azi-horoscop-zilnic-complet-pentru-toate-zodiile-10-decembrie-2026</link>
-            <guid isPermaLink="true">https://gjpress.ro/post/astrele-azi-horoscop-zilnic-complet-pentru-toate-zodiile-10-decembrie-2026</guid>
-            <category><![CDATA[Azi in Targu Jiu]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
